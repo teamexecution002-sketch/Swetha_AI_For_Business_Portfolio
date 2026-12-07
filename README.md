@@ -1,6 +1,6 @@
 # Applied AI Solutions for Business and Technology
 
-**Student Name:** Swetha
+**Student Name:** Swetha Gundeti
 
 ## Reflection
 
